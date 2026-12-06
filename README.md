@@ -8,6 +8,8 @@ Pixel-art portraits for 155 species (D&D sourcebooks and World of Warcraft races
 
 As GM: **Game Settings > Configure Settings > Campaign Icons > Apply icons**. Every spell and species that matches gets its icon. This covers world items, items on actors, and Item compendiums. Each item's previous icon is saved, and **Restore icons** puts it back.
 
+Items are matched by name, so spells and species from the SRD, D&D Beyond imports or your own entries all work. Species names are recognised in the usual forms: "High Elf", "Elf (High Elf)", "Elf, High". Run **Apply icons** again after adding new spells or species.
+
 You can also run it from a macro: `game.modules.get("campaign-icons").api.apply()` or `.restore()`.
 
 The icons are in `icons/spells/<spell-name>.png` and `icons/species/<species>.png` if you'd rather set them yourself.
