@@ -1,0 +1,11 @@
+{
+  "id": "campaign-icons",
+  "title": "Campaign Icons",
+  "description": "Original pixel-art icons for D&D 5e spells (661) and portraits for species (155), with a GM button that puts them on every matching spell and species in the world and its compendiums, and a Restore button that puts the old icons back.",
+  "version": "0.2.0",
+  "authors": [{ "name": "Ryan Parker" }],
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "relationships": { "systems": [{ "id": "dnd5e", "type": "system" }] },
+  "esmodules": ["scripts/main.mjs"],
+  "flags": {}
+}
