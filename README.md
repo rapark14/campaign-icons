@@ -2,7 +2,7 @@
 
 Original pixel-art icons for D&D 5e spells: 661 of them, one design per spell, coloured by damage type or element.
 
-Pixel-art portraits for 155 species (D&D sourcebooks and World of Warcraft races), one bust per species or variant.
+Travel-poster illustrations for 155 species (D&D sourcebooks and World of Warcraft races), one hand-drawn scene per species or variant.
 
 ## Use
 
