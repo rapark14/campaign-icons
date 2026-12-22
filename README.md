@@ -1,6 +1,6 @@
 # Campaign Icons
 
-Hand-drawn icons for D&D 5e spells: 661 of them, one design per spell. Each is a white shape on a framed background in the colour of its school of magic: Abjuration blue, Conjuration amber, Divination teal, Enchantment pink, Evocation red, Illusion purple, Necromancy charcoal, Transmutation green.
+Hand-drawn icons for D&D 5e spells: 762 of them, one design per spell. Each is a white shape on a framed background in the colour of its school of magic: Abjuration blue, Conjuration amber, Divination teal, Enchantment pink, Evocation red, Illusion purple, Necromancy charcoal, Transmutation green.
 
 Travel-poster illustrations for 155 species (D&D sourcebooks and World of Warcraft races), one hand-drawn scene per species or variant.
 
